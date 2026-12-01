@@ -1,6 +1,6 @@
 # Change Log
 
-## Unreleased
+## 0.17.0
 
 - Tested with X-HEEP [c3a91b3](https://github.com/x-heep/x-heep/commit/c3a91b3cd3f4327d9953eb22099de978c294cbec).
 

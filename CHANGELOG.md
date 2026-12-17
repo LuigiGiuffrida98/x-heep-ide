@@ -1,6 +1,6 @@
 # Change Log
 
-## Unreleased
+## 0.19.0
 
 - Tested with X-HEEP [faf0879](https://github.com/x-heep/x-heep/commit/faf08797e6b1a42fcbdb0dce1c84523028c65691).
 
